@@ -1,0 +1,9 @@
+name: rtl8188cu
+load: rtl8188cu.km
+depends:
+  - wifi
+match:
+  - bus: usb
+    vendor: 0x0bda
+    device: 0x8176
+    class: 0xff
