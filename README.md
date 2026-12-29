@@ -41,7 +41,8 @@ refuses to bind the USB function.
 
 ## Layout
 
-- `rtl8188cu/` - module manifest (`module.yaml`) and kernel CMake integration
+- `module.yaml` - devd module manifest
+- `rtl8188cu/` - kernel CMake integration
 - `src/` - driver, chip/firmware bring-up, EFUSE/PHY code, `module_main.cpp`
 - `tests/` - host unit tests
 - `tools/gen_phy_tables.py` - PHY table generator
