@@ -34,10 +34,11 @@ Host unit tests:
 
 No firmware is vendored in this repository.  The image must provide:
 
-    /firmware/rtl8192cufw.bin
+    /mod/firmware/rtl8192cufw.bin
 
-Without it the module still loads; the driver logs `firmware missing` and
-refuses to bind the USB function.
+normally installed by the `firmwarertl8188cu` package (the `modrtl8188cu`
+package depends on it).  Without it the module still loads; the driver logs
+`firmware missing` and refuses to bind the USB function.
 
 ## Layout
 
