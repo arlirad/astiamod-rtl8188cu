@@ -1,6 +1,11 @@
 name: rtl8188cu
 load: rtl8188cu.km
 depends:
+  - eth
+  - ip
+  - udp
+  - tcp
+  - usb
   - wifi
 match:
   - bus: usb

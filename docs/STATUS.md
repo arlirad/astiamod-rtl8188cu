@@ -1,7 +1,8 @@
 # RTL8188CU USB Wi-Fi driver status
 
 This module lives in `astiamod-rtl8188cu` and depends on `astiamod-wifi` for
-the Wi-Fi control plane API and registry.
+the Wi-Fi control plane API and registry, `usb` for the USB host stack, and
+the network stack (`eth`, `ip`, `udp`, `tcp`).
 
 USB class driver for the Realtek RTL8188CU/RTL8192CU family
 (`0bda:8176`) - the A10 tablet's internal Wi-Fi module on EHCI1.
