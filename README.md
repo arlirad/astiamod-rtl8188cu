@@ -5,7 +5,9 @@ Realtek RTL8188CU/RTL8192CU USB Wi-Fi driver for Astia.
 The driver binds the USB function (`0bda:8176`) through the Astia USB host,
 brings the chip up (power-on, firmware, MAC/BB/RF), and registers its radio
 with the Wi-Fi control plane in
-[astiamod-wifi](https://github.com/arlirad/astiamod-wifi).
+[astiamod-wifi](https://github.com/arlirad/astiamod-wifi).  Its module
+dependencies are `wifi`, `usb`, and the network stack (`eth`, `ip`, `udp`,
+`tcp`).
 
 ## Building
 
